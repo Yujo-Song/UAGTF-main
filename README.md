@@ -1,6 +1,6 @@
 # README
 
-# UAGTF
+# UnKGE-GSFC
 
 ## Install
 
@@ -21,7 +21,7 @@ tqdm
 ```undefined
 python main_{dataset}.py
 ```
-You can change the parameters in the `main_{dataset}.py`​ file to control the training process, and the final results are saved in folder `/trained_models/{dataset}/{model_name}`​.
+You can change the parameters in the `main_{dataset}.py`​ file to control the training process, and the final results are saved in folder `./trained_models/{dataset}/{model_name}`​.
 
 ## Test
 
@@ -31,4 +31,4 @@ python main_{dataset}.py --only_test
 
 You must use ` --only_test`​ to choose mode
 
-You must place the `model.pt`​ file in the `/trained_models/data/checkpoint`​ directory.
+You must place the `model.pt`​ file in the `./trained_models/data/checkpoint`​ directory.
